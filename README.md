@@ -1,15 +1,20 @@
 #Team Task Manager
-A simple Full-Stack Task Management application built to manage team assignments with role-based access control.
-
-#Project Links 
-Live Demo: https://team-task-manager-production-dd88.up.railway.app/
-
-#Tech Stack
-Backend: Node.js, Express.js
-Frontend: HTML,Bootstrap (for simple Styling), EJS (Template Engine)
-Database: MongoDB (via Mongoose)
-Tools: MongoDB Compass, Git, Railway
+A simple full-stack web application built for the Ethara AI assessment. This application allows an Admin to create tasks and Members to view them.
 
 #Features
-User Authentication: Simple signup and login system.
-Role-Based Views:- 
+*User Authentication(Login and Signup).
+*Role-based access(Admin vs. Member).
+*Task creation and dashboard display.
+*Connected to MongoDB for data storage.
+
+#Tech Stack
+*Frontend:* HTML, Bootstrap, EJS
+*Backend:* Node.js, Express.js
+*Database:* MongoDB (via MongoAtlas)
+
+#How to Run Locally
+1. Clone this repository.
+2. Run npm install to install dependencies.
+3. Ensure MongoDB is running on your machine.
+4. Run node app.js.
+5. Open http://localhost:3000 in your browser.
