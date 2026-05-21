@@ -1,3 +1,5 @@
+require('dotenv').config();
+
 const express=require("express");
 const mongoose=require("mongoose");
 const session=require("express-session");
@@ -5,7 +7,8 @@ const User=require("./models/User");
 const Task=require("./models/Task");
 const app=express();
 
-const MONGO_URL="mongodb://localhost:27017/taskDB";
+
+const MONGO_URL = process.env.ATLASDB_URL || "mongodb://127.0.0.1:27017/taskDB";
 main()
 .then(()=>{
         console.log("Connected to Database!!");
@@ -75,6 +78,7 @@ app.get("/logout",(req,res)=>{
     res.redirect("/");
 });
 
-app.listen(3000,()=>{
-    console.log("App is listening to port 3000!!");
+const port = process.env.PORT || 3000;
+app.listen(port, "0.0.0.0", () => {
+    console.log(`Server is running on port ${port}`);
 });
