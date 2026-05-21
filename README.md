@@ -13,8 +13,8 @@ A simple full-stack web application built for the Ethara AI assessment. This app
 *Database:* MongoDB (via MongoAtlas)
 
 #How to Run Locally
-1. Clone this repository.
-2. Run npm install to install dependencies.
-3. Ensure MongoDB is running on your machine.
-4. Run node app.js.
-5. Open http://localhost:3000 in your browser.
+1.Clone this repository.
+2.Run npm install to install dependencies.
+3.Ensure MongoDB is running on your machine.
+4.Run node app.js.
+5.Open http://localhost:3000 in your browser.
